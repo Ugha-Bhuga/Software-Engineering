@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\form1class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form1class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\form11.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form11.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form11.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form11.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|c:\\users\\ali_r\\desktop\\se project final\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C7EA81-DA19-47CC-A99C-E2B2FD01782A}|PROJECT.csproj|solutionrelative:signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form10.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form10.cs",
+              "RelativeDocumentMoniker": "Form10.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form10.cs [Design]",
+              "RelativeToolTip": "Form10.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:50.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form11.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.cs",
+              "RelativeDocumentMoniker": "Form11.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.cs [Design]",
+              "RelativeToolTip": "Form11.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:41.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form4.cs [Design]",
+              "RelativeToolTip": "Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:34.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form6.cs",
+              "RelativeDocumentMoniker": "Form6.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form6.cs [Design]",
+              "RelativeToolTip": "Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:32.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form7.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form7.cs",
+              "RelativeDocumentMoniker": "Form7.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form7.cs [Design]",
+              "RelativeToolTip": "Form7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:30.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form8.cs",
+              "RelativeDocumentMoniker": "Form8.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form8.cs [Design]",
+              "RelativeToolTip": "Form8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:28.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form9.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form9.cs",
+              "RelativeDocumentMoniker": "Form9.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form9.cs [Design]",
+              "RelativeToolTip": "Form9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:26.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form5.cs",
+              "RelativeDocumentMoniker": "Form5.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form5.cs [Design]",
+              "RelativeToolTip": "Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:11:07.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAUwCYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:08:06.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "form1Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form1Class1.cs",
+              "RelativeDocumentMoniker": "form1Class1.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\form1Class1.cs",
+              "RelativeToolTip": "form1Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:07:57.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.Designer.cs",
+              "RelativeToolTip": "Form2.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:07:46.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:07:08.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:07:02.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form11.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.Designer.cs",
+              "RelativeDocumentMoniker": "Form11.Designer.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.Designer.cs",
+              "RelativeToolTip": "Form11.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:04:05.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form11.resx",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.resx",
+              "RelativeDocumentMoniker": "Form11.resx",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form11.resx",
+              "RelativeToolTip": "Form11.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-11-26T08:04:05.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form3.cs [Design]",
+              "RelativeToolTip": "Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T08:04:05.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAIwEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T15:45:54.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "signup.cs",
+              "DocumentMoniker": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\signup.cs",
+              "RelativeDocumentMoniker": "signup.cs",
+              "ToolTip": "C:\\Users\\ali_r\\Desktop\\SE PROJECT FINAL\\signup.cs",
+              "RelativeToolTip": "signup.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAkwCYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T15:45:07.063Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
